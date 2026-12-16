@@ -11,7 +11,7 @@
 
 *Beyond the code. Beyond the conventional.*
 
-**MONGezi OTTO MAHLANGU**
+**MONGEZI OTTO MAHLANGU**
 
 Software Engineering · Intelligent Systems · Digital Infrastructure
 
