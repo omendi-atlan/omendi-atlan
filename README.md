@@ -4,8 +4,6 @@
 
 # ATLANTIS
 
-### SOVEREIGN INTELLIGENCE
-
 *Beyond the code. Beyond the conventional.*
 
 **MONGEZI OTTO MAHLANGU**
