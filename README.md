@@ -1,59 +1,105 @@
-# ATLANTIS — Sovereign Intelligence
+<!--
+  ATLANTIS — personal engineering profile
+  Design language: classical editorial, restrained ornament, evidence-led presentation.
+-->
 
-> **Beyond the code. Beyond the conventional.**
->
-> An independent engineering identity focused on building, understanding, and presenting practical software systems.
+<div align="center">
 
-&lt;p align="center"&gt;
-  &lt;strong&gt;SOFTWARE ENGINEERING · INTELLIGENT SYSTEMS · DIGITAL INFRASTRUCTURE&lt;/strong&gt;
-&lt;/p&gt;
+# ATLANTIS
 
----
+### SOVEREIGN INTELLIGENCE
 
-## The Identity
+*Beyond the code. Beyond the conventional.*
 
-**ATLANTIS** is the personal technology and engineering identity behind this GitHub portfolio. It represents a disciplined approach to learning, experimentation, purposeful engineering, and evidence-led development—not a government, registered institution, or claim of sovereign legal status.
+**MONGezi OTTO MAHLANGU**
 
-The work spans application development, AI-enabled workflows, automation, and cloud-native infrastructure. Projects are presented according to what their repositories and demonstrations can substantiate.
+Software Engineering · Intelligent Systems · Digital Infrastructure
 
-## Engineering Focus
+✦ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ ✦
 
-- **Software development:** application design, implementation, debugging, and maintainability.
-- **Intelligent systems:** practical AI/LLM applications and agentic workflow experimentation.
-- **Cloud-native engineering:** Docker, Kubernetes, GitOps, and CI/CD practices.
-- **Automation:** repeatable workflows, tooling, and operational improvements.
-- **Visual evidence:** screenshots, demonstrations, and concrete outputs that show what projects actually do.
+</div>
 
-## Selected Work
+## I. The Identity
 
-| Project | Focus | Repository |
+**ATLANTIS** is the personal engineering identity and portfolio of **Mongezi Otto Mahlangu**.
+
+It represents a considered approach to software: understand the problem, build with purpose, verify the result, and present the evidence. The portfolio brings together application development, intelligent systems, automation, and cloud-native engineering.
+
+The name is an independent creative identity—not a government, registered institution, or claim of legal sovereignty.
+
+## II. Selected Work
+
+A curated selection of public repositories. Each project links to its source, documentation, and available demonstrations.
+
+| Work | Discipline | What the repository demonstrates |
 |---|---|---|
-| GitOps Portfolio | Flask, Docker, GitHub Actions, Kubernetes, and Argo CD deployment demonstration | [gitops-portfolio](https://github.com/omendi-atlan/gitops-portfolio) |
-| ExamGen AI | Evidence-driven academic examination generation workflow | [examgen-ai](https://github.com/omendi-atlan/examgen-ai) |
-| Orbital Station Operations Management System | C# academic software project | [OrbitalStationOperationsManagementSystem](https://github.com/omendi-atlan/OrbitalStationOperationsManagementSystem) |
-| Integrity Check | Log integrity and verification tooling | [integrity-check](https://github.com/omendi-atlan/integrity-check) |
-| BugSystem | Browser-based bug tracking project | [BugSystem](https://github.com/omendi-atlan/BugSystem) |
+| [GitOps Portfolio](https://github.com/omendi-atlan/gitops-portfolio) | Cloud-native delivery | A containerised portfolio with Docker, GitHub Actions, GHCR, Kubernetes, Kustomize, and Argo CD configuration. |
+| [ExamGen AI](https://github.com/omendi-atlan/examgen-ai) | AI-assisted applications | A deployable application foundation for configurable assessments, validated AI question generation, and objective scoring. |
+| [Orbital Command Console](https://github.com/omendi-atlan/OrbitalStationOperationsManagementSystem) | C# application engineering | A space-station operations simulation covering life-support monitoring, crew management, EVA workflows, and automated domain checks. |
+| [Integrity Check](https://github.com/omendi-atlan/integrity-check) | Python security tooling | A command-line file-integrity utility using SHA-256 fingerprints and HMAC-authenticated baselines. |
+| [BugSystem](https://github.com/omendi-atlan/BugSystem) | Browser applications | A local-first issue-tracking prototype with a Kanban dashboard, issue management, and browser storage. |
 
-*Project descriptions are intentionally concise. Consult each repository for its current implementation, status, setup instructions, and visual evidence.*
+## III. In View — Project Evidence
 
-## Technology Interests
+The following captures come from the projects themselves. They are included to show working interfaces rather than imply that a diagram or decorative graphic is proof of functionality.
 
-`C#` `TypeScript` `Python` `Docker` `Kubernetes` `GitOps` `GitHub Actions` `CI/CD` `AI/LLM Applications`
+<div align="center">
 
-These are areas of active development and interest; individual repositories remain the source of truth for the technologies actually implemented in each project.
+**GITOPS PORTFOLIO**
 
-## Working Principles
+<img src="https://raw.githubusercontent.com/omendi-atlan/gitops-portfolio/main/assets/screenshots/portfolio-homepage.png" alt="GitOps portfolio website homepage" width="88%">
 
-1. **Evidence over claims** — demonstrate functionality rather than inventing outcomes.
-2. **Build with intent** — keep architecture, scope, and implementation understandable.
-3. **Preserve project integrity** — respect each repository's existing direction and history.
-4. **Make work visible** — prioritize useful screenshots, recordings, demos, and reproducible outputs.
-5. **Improve continuously** — learn through iteration, testing, review, and documentation.
+*Rendered portfolio interface.*
 
-## Connect
+✦
 
-- GitHub: [@omendi-atlan](https://github.com/omendi-atlan)
+**EXAMGEN AI**
 
----
+<img src="https://raw.githubusercontent.com/omendi-atlan/examgen-ai/main/assets/screenshots/examgen-workspace.png" alt="ExamGen AI student workspace" width="88%">
 
-&lt;p align="center"&gt;&lt;sub&gt;ATLANTIS · PERSONAL ENGINEERING IDENTITY&lt;/sub&gt;&lt;/p&gt;
+*Assessment workspace from the current application foundation.*
+
+✦
+
+**BUGSYSTEM**
+
+<img src="https://raw.githubusercontent.com/omendi-atlan/BugSystem/main/assets/screenshots/bugsystem-dashboard.png" alt="BugSystem Kanban dashboard" width="88%">
+
+*Browser-based issue-tracking dashboard.*
+
+</div>
+
+For execution details, test instructions, evidence provenance, and project limitations, consult each repository's README.
+
+## IV. Engineering Interests
+
+| Field | Current areas of focus |
+|---|---|
+| Application development | C#, TypeScript, Python |
+| Intelligent systems | AI/LLM applications, structured generation, agentic workflows |
+| Infrastructure | Docker, Kubernetes, GitOps |
+| Delivery engineering | GitHub Actions, CI/CD, reproducible workflows |
+| Quality | Testing, validation, maintainability, evidence-based documentation |
+
+These are areas of development and interest. The individual repositories—not this profile summary—are the authority on each project's implemented technologies and current capabilities.
+
+## V. Principles of Practice
+
+1. **Substance before spectacle.** Present real work and distinguish implementation from aspiration.
+2. **Evidence before assertion.** Use reproducible outputs, screenshots, demonstrations, and tests.
+3. **Clarity of design.** Prefer understandable systems and deliberate technical decisions.
+4. **Respect for the work.** Preserve repository history, project intent, and implementation integrity.
+5. **Continuous refinement.** Improve through experimentation, review, and measured iteration.
+
+## VI. Correspondence
+
+- **GitHub:** [@omendi-atlan](https://github.com/omendi-atlan)
+- **Profile portfolio:** [ATLANTIS](https://github.com/omendi-atlan/omendi-atlan)
+
+<div align="center">
+
+✦ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ ✦
+
+<sub>ATLANTIS · AN INDEPENDENT ENGINEERING PORTFOLIO</sub>
+
+</div>
